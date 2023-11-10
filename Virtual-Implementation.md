@@ -25,13 +25,13 @@
 ![WhatsApp Image 2023-11-10 at 11 35 19_2a34b09b](https://github.com/A-Division-2023-24-Odd/Repo-03/assets/147177005/0c1b12fc-8d0f-45ea-bbb0-e85eb296f036)
 
 
-### **3D Model**
+### **2.3D Model**
 
 "C:\Users\Vishal\OneDrive\Pictures\can crusher\Full assible.zip"
 
 
 
-### **2.Circuit Diagram**
+### **3.Circuit Diagram**
 
 **Subsystem 1:Crushing Unit**
 
@@ -52,7 +52,7 @@
 
 
 
-### **3. Flow Chart**
+### **4. Flow Chart**
 
 **Subsystem 1:Crushing Unit**
 
@@ -71,12 +71,12 @@
 
 ![Screenshot 2023-11-09 224358](https://github.com/A-Division-2023-24-Odd/Repo-03/assets/147177005/81765233-1a1d-48e1-b162-774409f48fd5)
 
-### **Final Flowchart**
+### **5.Final Flowchart**
 
 ![Screenshot 2023-11-09 230051](https://github.com/A-Division-2023-24-Odd/Repo-03/assets/147177005/8f5d4c6d-c2ac-46e3-8301-6d425a933dd1)
 
 
-### **Bill Of Materials**
+### **6.Bill Of Materials**
 
 **Electrical items/parts**
 <html>
@@ -137,7 +137,7 @@ Sl No | Part Name | Person Resp. | Name of the Material | Specifications | Qty |
 </body>
 </html>
 
-### **Mechanism and resource specification**
+### **7.Mechanism and resource specification**
 Linkage Mechanism
 
 
