@@ -28,8 +28,6 @@ Diameter = 7cm
 
 Radius = 3.5cm
 
-Volume(2) = Length*Breadth*Height = 360 cubic centimeters = 360*10^-6cubic meter
-
 Volume = Volume(1) + Volume(2) = 360*10^-6 + 30*10^-6 = 390*10^-6 cubic meter
 
 Mass,m = rhovolume
