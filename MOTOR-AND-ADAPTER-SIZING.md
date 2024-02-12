@@ -58,7 +58,7 @@ Safety factor = 1.5
 
 `T = 9.49*1.5 = 14.235 kgcm`
 
-Therefore,the size of DC motor required is 3.5 rpm.
+Therefore,the size of DC motor required is 1000 rpm.
 
 **ADAPTER SIZING:-**
 
@@ -66,7 +66,7 @@ Therefore,the size of DC motor required is 3.5 rpm.
 
 We require 1 DC motor
 
-therefore, 300 = 300mA @ 12V
+therefore, 300 = 300mA @ 24V
 
 (100+80+4)ma = 184mA @ 5V
 
@@ -74,5 +74,5 @@ Safety factor = 1.2
 
 therefore, = 360mA @ 12V , 284mA@ 5V
 
-Therefore adapter of 1A and 12V and 1A and 5V is required.
+Therefore adapter of 1A and 24V and 1A and 5V is required.
  
